@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: envwrap
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 2d5be51ce9a4c84e46f67077cc36aa57a80474a438c78ddf8f9932e2aa282b76
+  sha256: fb2d40e826d1b7e90f787d1143188fe5ff76790751ad6d0d92714b51d3ed7329
 
 build:
   number: 0
